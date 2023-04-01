@@ -1,1 +1,1 @@
-Welcome to the PillowWars wiki!
+Pillow Wars Update Logs
